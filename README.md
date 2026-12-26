@@ -1,35 +1,32 @@
 # jbraganca_www_v1
 
-Landing page pessoal de *João Bragança* — `www.jbraganca.com.br`.
+Landing page pessoal de *João Bragança*, em `www.jbraganca.com.br`.
 
-Site estático single-page (zero build), no mesmo estilo visual Apple-like
-dos outros sites (`fundos.jbraganca.com.br` e `projects.jbraganca.com.br`).
+Site estático de uma página, sem build. Visual em preto, cinzas e branco, com os verdes do hubdoespec nos cartões de Atuação,
+com tipografia leve (Host Grotesk) e retrato recortado.
 
-## Estrutura (out/2026)
+## Estrutura (dez/2026)
 
 ```
-index.html               # página única, para clientes e prospects
-CNAME                    # www.jbraganca.com.br
-shared/site.css          # visual da página (mesmo da página Sobre do Invest Analysis)
-shared/assets/photos/joao_web.jpg   # foto de terno, 640 px (a original fica em joao_hero.jpg)
-shared/assets/logos/     # Itaú, Inter, Alfa, Ibmec, UFMG (trajetória e formação)
-assinatura-email.html    # assinatura de e-mail
-favicon.svg, favicon-180.png        # ícone "jb." (navegador e tela inicial do celular)
+index.html                # página única, para clientes e prospects
+CNAME                     # www.jbraganca.com.br
+shared/site.css           # visual da página
+shared/assets/og.jpg      # imagem de compartilhamento
+shared/assets/photos/     # foto original e recorte usado na página
+assinatura-email.html     # assinatura de e-mail
+favicon.svg, favicon-180.png   # ícone "jb."
 ```
 
-## Conteúdo (página única com âncoras)
+## Conteúdo
 
-1. Topo: marca, seções, tema claro/escuro, Conversar
-2. Hero: "Construa legado com método.", certificações, foto e bio
-3. Números: 10 anos, 190 famílias, R$ 850 MM, CFP®
-4. Como posso ajudar: os três pilares (construir, proteger, transmitir)
-5. Como funciona: conversa, diagnóstico, proposta e acompanhamento
-6. A ferramenta por trás: Invest Analysis (projects.jbraganca.com.br)
-7. Trajetória: linha do tempo proporcional (JS no fim do HTML), Itaú e Inter
-8. Formação e certificações · Especialidades
-9. Contato: e-mail e LinkedIn
+1. Abertura: "Olá", números (10 anos, 190 famílias, R$ 850 MM) e retrato
+2. Sobre
+3. Atuação: construir, proteger, transmitir
+4. Projeto: hubdoespec (hubdoespec.com.br, antigo Invest Analysis)
+5. Trajetória, formação e certificações
+6. Contato: e-mail e LinkedIn
 
-Tema escuro por padrão; preferência em localStorage['site-theme'].
+Os números aparecem também no site hubdoespec (páginas Sobre e Conheça): ao mudar um, mudar o outro.
 
 ## Publicação
 
