@@ -18,7 +18,7 @@ favicon.svg, favicon-180.png   # ícone "jb."
 
 ## Conteúdo
 
-1. Abertura: "Olá", apresentação e números (10 anos, 190 famílias, R$ 850 MM)
+1. Abertura: nome em destaque, apresentação e números (10 anos, 190 famílias, R$ 850 MM)
 2. Sobre
 3. Atuação: construir, proteger, transmitir
 4. Projeto: hubdoespec (hubdoespec.com.br, antigo Invest Analysis)
@@ -30,3 +30,4 @@ Os números aparecem também no site hubdoespec (páginas Sobre e Conheça): ao 
 ## Publicação
 
 GitHub Pages a partir da branch main deste repositório: o push publica.
+Mudou o `site.css`: troque o `?v=` dele no `index.html`, senão o cache mistura a página nova com o visual antigo.

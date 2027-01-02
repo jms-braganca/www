@@ -29,18 +29,19 @@ h2 { font-size: clamp(38px, 5vw, 64px); }
 .topo nav { display: flex; gap: 32px; margin-right: auto; }
 .topo nav a:hover { text-decoration: underline; text-underline-offset: 5px; }
 
-.hero { flex: 1; position: relative; display: flex; gap: clamp(32px, 5vw, 80px); min-height: 600px; }
-.lateral { writing-mode: vertical-rl; transform: rotate(180deg); display: flex; flex-direction: row-reverse; align-items: center; gap: 18px; padding: 48px 0; font-size: 13px; color: var(--cinza); }
-.lateral i { flex: 1; width: 1px; background: #c8c8c8; }
-.hero-texto { display: flex; flex-direction: column; justify-content: flex-end; gap: 48px; padding-block: 48px; flex: 1; min-width: 0; }
-.numeros { align-self: flex-end; width: clamp(220px, 24vw, 320px); flex: none; padding-bottom: 48px; }
-.numeros li { padding-block: 24px; border-top: 1px solid #c8c8c8; }
-.numeros li:last-child { padding-bottom: 0; }
-.numeros b { display: block; font-size: clamp(36px, 4.2vw, 58px); font-weight: 300; letter-spacing: -.03em; line-height: 1.2; white-space: nowrap; }
-.numeros span { font-size: 15px; margin-top: 4px; line-height: 1.35; color: var(--cinza); display: block; }
-.ola { display: block; font-size: clamp(120px, 23vw, 340px); font-weight: 300; letter-spacing: -.06em; line-height: .95; margin-left: -.05em; }
-.nome { display: block; font-size: clamp(19px, 1.9vw, 27px); letter-spacing: -.015em; line-height: 1.4; margin-top: 28px; max-width: 25em; text-wrap: balance; }
-.descer { font-size: 15px; align-self: flex-start; }
+.hero { flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 56px; padding-block: clamp(32px, 6vh, 72px) 56px; }
+.hero h1 { margin-block: auto; }
+.ola { display: block; font-size: clamp(24px, 2.6vw, 38px); font-weight: 300; color: var(--cinza); letter-spacing: -.02em; margin-bottom: 12px; }
+/* O nome ocupa a largura toda: ~6,1em numa linha, ~3,9em em duas (celular). */
+.nome { display: block; font-size: min(14.4vw, 208px); font-weight: 300; letter-spacing: -.05em; line-height: 1; margin-left: -.03em; white-space: nowrap; }
+.hero-base { display: grid; grid-template-columns: 1fr 1.5fr; gap: 32px clamp(40px, 6vw, 96px); align-items: stretch; border-top: 1px solid #c8c8c8; padding-top: 32px; }
+.hero-texto { display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; gap: 28px; }
+.hero-texto p { font-size: clamp(18px, 1.6vw, 22px); letter-spacing: -.01em; line-height: 1.4; max-width: 20em; text-wrap: balance; }
+.descer { font-size: 15px; }
+.descer:hover { text-decoration: underline; text-underline-offset: 5px; }
+.numeros { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 24px; }
+.numeros b { display: block; font-size: clamp(32px, 4vw, 56px); font-weight: 300; letter-spacing: -.04em; line-height: 1.1; white-space: nowrap; }
+.numeros span { display: block; font-size: 15px; line-height: 1.35; color: var(--cinza); margin-top: 8px; }
 
 /* Seções */
 .sec { padding-top: clamp(88px, 11vw, 160px); }
@@ -88,15 +89,14 @@ h2 { font-size: clamp(38px, 5vw, 64px); }
 
 @media (max-width: 820px) {
   .topo { padding-block: 20px; justify-content: space-between; }
-  .topo nav, .lateral, .descer { display: none; }
-  .hero { flex-direction: column; justify-content: space-between; gap: 48px; min-height: 0; }
-  .hero-texto { justify-content: center; padding-block: 20px 0; }
-  .numeros { display: flex; justify-content: space-between; gap: 14px; width: 100%; padding-bottom: 36px; }
-  .numeros li, .numeros li:last-child { padding-block: 16px 0; flex: 1 1 auto; }
-  .numeros b { font-size: 22px; }
-  .numeros span { font-size: 12px; }
-  .ola { font-size: clamp(112px, 38vw, 220px); }
-  .nome { margin-top: 12px; max-width: 23em; }
+  .topo nav, .descer { display: none; }
+  .hero { gap: 40px; padding-block: 24px 32px; }
+  .nome { font-size: calc((100vw - 2 * var(--margem)) / 4.1); line-height: .95; }
+  .nome span { display: block; }
+  .hero-base { grid-template-columns: 1fr; padding-top: 24px; }
+  .numeros { gap: 14px; }
+  .numeros b { font-size: clamp(21px, 6vw, 40px); }
+  .numeros span { font-size: 12px; margin-top: 4px; }
   .cabeca, .sobre, .colunas, .cartoes, .projeto, .base, .contato-texto { grid-template-columns: 1fr; }
   .colunas { margin-top: 32px; }
   .cartoes { gap: 16px; }

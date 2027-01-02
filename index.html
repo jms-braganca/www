@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300..600&display=swap">
-<link rel="stylesheet" href="shared/site.css">
+<link rel="stylesheet" href="shared/site.css?v=20270102b">
 </head>
 <body>
 
@@ -35,16 +35,18 @@
   </header>
 
   <section class="hero" aria-label="Apresentação">
-    <div class="lateral" aria-hidden="true"><span>Especialista em investimentos</span><i></i><span id="ano-lateral">2026</span></div>
-    <div class="hero-texto">
-      <h1><span class="ola">Olá</span> <span class="nome">— Sou João Bragança, especialista em investimentos private no Itaú Personnalité Wealth Advisory.</span></h1>
-      <a href="#sobre" class="descer">Conheça meu trabalho <span aria-hidden="true">↓</span></a>
+    <h1><span class="ola">Olá, sou</span> <span class="nome">João <span>Bragança</span></span></h1>
+    <div class="hero-base">
+      <div class="hero-texto">
+        <p>Especialista em investimentos private no Itaú Personnalité Wealth Advisory.</p>
+        <a href="#sobre" class="descer">Conheça meu trabalho <span aria-hidden="true">↓</span></a>
+      </div>
+      <ul class="numeros" aria-label="Em números">
+        <li><b>10 anos</b><span>no alta renda e private</span></li>
+        <li><b>190</b><span>famílias atendidas</span></li>
+        <li><b>R$ 850 MM</b><span>sob assessoria</span></li>
+      </ul>
     </div>
-    <ul class="numeros" aria-label="Em números">
-      <li><b>10 anos</b><span>no alta renda e private</span></li>
-      <li><b>190</b><span>famílias atendidas</span></li>
-      <li><b>R$ 850 MM</b><span>sob assessoria</span></li>
-    </ul>
   </section>
 </div>
 
@@ -137,7 +139,7 @@
 </footer>
 
 <script>
-  document.getElementById('ano').textContent = document.getElementById('ano-lateral').textContent = new Date().getFullYear();
+  document.getElementById('ano').textContent = new Date().getFullYear();
 </script>
 </body>
 </html>
