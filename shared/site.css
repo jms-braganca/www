@@ -1,4 +1,4 @@
-/* Página pessoal de João Bragança: preto, cinzas e os verdes do hubdoespec, tipografia leve, retrato recortado. */
+/* Página pessoal de João Bragança: preto, cinzas e os verdes do hubdoespec, tipografia leve, sem foto. */
 :root {
   --tinta: #222;
   --cinza: #666;
@@ -32,14 +32,15 @@ h2 { font-size: clamp(38px, 5vw, 64px); }
 .hero { flex: 1; position: relative; display: flex; gap: clamp(32px, 5vw, 80px); min-height: 600px; }
 .lateral { writing-mode: vertical-rl; transform: rotate(180deg); display: flex; flex-direction: row-reverse; align-items: center; gap: 18px; padding: 48px 0; font-size: 13px; color: var(--cinza); }
 .lateral i { flex: 1; width: 1px; background: #c8c8c8; }
-.hero-texto { display: flex; flex-direction: column; justify-content: space-between; gap: 40px; padding-block: 48px; position: relative; z-index: 1; width: 52%; }
-.numeros { display: flex; gap: clamp(24px, 3vw, 48px); }
-.numeros b { display: block; font-size: clamp(24px, 2.5vw, 34px); font-weight: 300; letter-spacing: -.03em; line-height: 1.2; white-space: nowrap; }
-.numeros span { font-size: 13px; line-height: 1.35; color: var(--cinza); display: block; }
-.ola { display: block; font-size: clamp(120px, 19vw, 280px); font-weight: 300; letter-spacing: -.06em; line-height: .95; margin-left: -.05em; }
-.nome { display: block; font-size: clamp(17px, 1.5vw, 21px); letter-spacing: -.01em; line-height: 1.45; margin-top: 24px; max-width: 23em; text-wrap: balance; }
+.hero-texto { display: flex; flex-direction: column; justify-content: flex-end; gap: 48px; padding-block: 48px; flex: 1; min-width: 0; }
+.numeros { align-self: flex-end; width: clamp(220px, 24vw, 320px); flex: none; padding-bottom: 48px; }
+.numeros li { padding-block: 24px; border-top: 1px solid #c8c8c8; }
+.numeros li:last-child { padding-bottom: 0; }
+.numeros b { display: block; font-size: clamp(36px, 4.2vw, 58px); font-weight: 300; letter-spacing: -.03em; line-height: 1.2; white-space: nowrap; }
+.numeros span { font-size: 15px; margin-top: 4px; line-height: 1.35; color: var(--cinza); display: block; }
+.ola { display: block; font-size: clamp(120px, 23vw, 340px); font-weight: 300; letter-spacing: -.06em; line-height: .95; margin-left: -.05em; }
+.nome { display: block; font-size: clamp(19px, 1.9vw, 27px); letter-spacing: -.015em; line-height: 1.4; margin-top: 28px; max-width: 25em; text-wrap: balance; }
 .descer { font-size: 15px; align-self: flex-start; }
-.retrato { position: absolute; right: var(--margem); bottom: 0; height: calc(100% + 20px); width: auto; max-width: 48%; object-fit: contain; object-position: 100% 100%; }
 
 /* Seções */
 .sec { padding-top: clamp(88px, 11vw, 160px); }
@@ -85,23 +86,17 @@ h2 { font-size: clamp(38px, 5vw, 64px); }
 .botao:hover { background: #dedede; }
 .fim { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; font-size: 13px; color: #a3a3a3; margin-top: clamp(72px, 9vw, 128px); }
 
-@media (max-width: 1180px) {
-  .retrato { max-width: 44%; }
-  .numeros { flex-wrap: wrap; }
-  .hero-texto { width: 46%; }
-  .nome { max-width: 17em; }
-}
 @media (max-width: 820px) {
   .topo { padding-block: 20px; justify-content: space-between; }
   .topo nav, .lateral, .descer { display: none; }
-  .hero { flex-direction: column; justify-content: space-between; gap: 0; min-height: 0; }
-  .hero-texto { width: 100%; padding-block: 20px 0; gap: 36px; }
-  .numeros { flex-wrap: nowrap; justify-content: space-between; gap: 14px; }
+  .hero { flex-direction: column; justify-content: space-between; gap: 48px; min-height: 0; }
+  .hero-texto { justify-content: center; padding-block: 20px 0; }
+  .numeros { display: flex; justify-content: space-between; gap: 14px; width: 100%; padding-bottom: 36px; }
+  .numeros li, .numeros li:last-child { padding-block: 16px 0; flex: 1 1 auto; }
   .numeros b { font-size: 22px; }
   .numeros span { font-size: 12px; }
   .ola { font-size: clamp(112px, 38vw, 220px); }
   .nome { margin-top: 12px; max-width: 23em; }
-  .retrato { position: static; height: auto; width: min(100%, 440px); max-width: none; aspect-ratio: 1 / 1.12; object-fit: cover; object-position: 50% 0; align-self: center; margin-top: 16px; }
   .cabeca, .sobre, .colunas, .cartoes, .projeto, .base, .contato-texto { grid-template-columns: 1fr; }
   .colunas { margin-top: 32px; }
   .cartoes { gap: 16px; }
